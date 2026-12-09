@@ -1,0 +1,24 @@
+{
+  "name": "WORTHIT \u2014 Before You Buy",
+  "short_name": "WORTHIT",
+  "description": "Compare prices across stores, check price history and buy at the lowest price. Free for everyone.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a1931",
+  "theme_color": "#0a1931",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
