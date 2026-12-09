@@ -4,31 +4,38 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="data:image/png;base64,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" />
+<link rel="apple-touch-icon" href="data:image/png;base64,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" />
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0a1931" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="WORTHIT" />
 <title>WORTHIT — Compare Prices, Buy at the Lowest</title>
 <meta name="description" content="WORTHIT compares prices across 100+ stores, tracks 90-day price history, finds coupons and lookalikes, and alerts you when prices drop — for products, flights, hotels, grocery, food and cabs." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#ffffff; --bg-soft:#f6f5ff; --bg-soft2:#eef2ff;
+  --bg:#ffffff; --bg-soft:#f2f5f9; --bg-soft2:#e6ecf4;
   --ink:#0b1220; --ink2:#3d4659; --muted:#6d7690;
   --line:#e4e6f2; --line2:#cdd2e8;
-  --brand:#5146d8; --brand-dark:#3d33b8; --brand-soft:#efedff;
-  --save:#0a8a5f; --save-dark:#067350; --save-bg:#e5f6ef;
-  --gold:#e9a13b;
+  --brand:#0e2a47; --brand-dark:#081a30; --brand-soft:#eaf0f7; --navy:#0a1931; --navy2:#12294d;
+  --save:#07875a; --save-dark:#056845; --save-bg:#e5f6ef;
+  --gold:#e3b341; --gold-dark:#b8892a;
   --red:#d63a3a; --red-bg:#fdeeee;
   --amber:#b97a0e; --amber-bg:#fdf3e0;
-  --shadow:0 24px 60px rgba(38,32,120,.14);
-  --shadow-sm:0 10px 30px rgba(38,32,120,.10);
+  --shadow:0 24px 60px rgba(10,25,49,.14);
+  --shadow-sm:0 10px 30px rgba(10,25,49,.10);
   --radius:20px;
   --nav-bg:rgba(255,255,255,.9);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
-h1,h2,h3,.disp{font-family:"Sora","Manrope",sans-serif;letter-spacing:-.015em}
+h1,h2,h3,.disp{font-family:"Bricolage Grotesque","Manrope",sans-serif;letter-spacing:-.015em}
 a{color:var(--brand)}
 button,[role="button"],select,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
 img,svg{max-width:100%}
@@ -50,7 +57,7 @@ section{padding:64px 0}
 #splash.gone{opacity:0;visibility:hidden}
 #splash .mark-lg{width:84px;height:84px;animation:markpop .8s cubic-bezier(.2,.9,.3,1.25) both}
 @keyframes markpop{0%{transform:scale(.4) rotate(-14deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
-#splash .word{display:flex;font-family:"Sora",sans-serif;font-weight:800;font-size:clamp(2.4rem,9vw,3.8rem);letter-spacing:.01em;color:var(--ink)}
+#splash .word{display:flex;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(2.4rem,9vw,3.8rem);letter-spacing:.01em;color:var(--ink)}
 #splash .word span{opacity:0;transform:translateY(24px);animation:rise .5s cubic-bezier(.2,.9,.3,1.2) forwards}
 #splash .word span.brand{color:var(--brand)}
 @keyframes rise{to{opacity:1;transform:none}}
@@ -62,20 +69,20 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 .nav-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand .mark{width:38px;height:38px;flex:none}
-.brand .wm{font-family:"Sora",sans-serif;font-weight:800;font-size:1.42rem;letter-spacing:.01em;line-height:1}
+.brand .wm{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.42rem;letter-spacing:.01em;line-height:1}
 .brand .wm i{font-style:normal;color:var(--brand)}
 .brand small{display:block;font-family:"Manrope",sans-serif;font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-top:3px}
 .nav-links{display:flex;gap:2px;align-items:center}
 .nav-links a{color:var(--ink2);text-decoration:none;font-weight:700;font-size:.9rem;padding:10px 12px;border-radius:10px;display:inline-flex;align-items:center;min-height:2.75rem}
 .nav-links a:hover{background:var(--brand-soft);color:var(--ink)}
-.nav-cta{background:var(--brand);color:#fff !important;border-radius:10px;padding:10px 18px !important;box-shadow:0 8px 20px rgba(81,70,216,.35)}
+.nav-cta{background:var(--brand);color:#fff !important;border-radius:10px;padding:10px 18px !important;box-shadow:0 8px 20px rgba(14,42,71,.35)}
 .nav-cta:hover{background:var(--brand-dark) !important}
 @media(max-width:760px){.nav-links a:not(.nav-cta){display:none}}
 
 /* ---------- Buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;font-family:inherit;font-weight:800;font-size:1rem;padding:14px 26px;border-radius:12px;text-decoration:none;min-height:3.3rem;transition:transform .15s,box-shadow .15s,background .15s}
 .btn:active{transform:scale(.97)}
-.btn-main{background:var(--brand);color:#fff;box-shadow:0 14px 30px rgba(81,70,216,.35)}
+.btn-main{background:var(--brand);color:#fff;box-shadow:0 14px 30px rgba(14,42,71,.35)}
 .btn-main:hover{background:var(--brand-dark)}
 .btn-ghost{background:#fff;color:var(--brand);border:1.5px solid var(--line2)}
 .btn-ghost:hover{border-color:var(--brand)}
@@ -83,7 +90,7 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 .btn-buy:hover{background:var(--brand-dark)}
 
 /* ---------- Hero ---------- */
-.hero{background:linear-gradient(180deg,#eceaff 0%,#f6f5ff 34%,#ffffff 78%);padding:56px 0 26px;overflow:hidden}
+.hero{background:linear-gradient(180deg,#e8edf4 0%,#f2f5f9 34%,#ffffff 78%);padding:56px 0 26px;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
 @media(max-width:920px){.hero-grid{grid-template-columns:1fr}}
 .hero h1{font-size:clamp(2.35rem,6.2vw,3.85rem);line-height:1.06;margin:0 0 16px;font-weight:800}
@@ -102,7 +109,7 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 .qchip:hover{border-color:var(--brand);color:var(--brand)}
 .hero-points{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px}
 .hero-points .hp{text-align:left}
-.hero-points .hp b{font-family:"Sora",sans-serif;font-size:.92rem;display:flex;gap:7px;align-items:center}
+.hero-points .hp b{font-family:"Bricolage Grotesque",sans-serif;font-size:.92rem;display:flex;gap:7px;align-items:center}
 .hero-points .hp small{color:var(--muted);font-weight:600;font-size:.76rem;display:block;margin-top:1px}
 .laurel{color:var(--gold);flex:none}
 
@@ -114,29 +121,29 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 .base-card .bc-top b{color:var(--brand-dark)}
 .base-card .bc-top .pill{margin-left:auto;background:var(--brand);color:#fff;font-size:.72rem;font-weight:800;padding:6px 12px;border-radius:999px;white-space:nowrap}
 .bc-prod{display:flex;gap:14px;align-items:center}
-.bc-thumb{width:86px;height:104px;border-radius:12px;background:linear-gradient(160deg,#eef2ff,#e2e6fb);display:grid;place-items:center;flex:none}
+.bc-thumb{width:86px;height:104px;border-radius:12px;background:linear-gradient(160deg,#eaf0f7,#d7e0ee);display:grid;place-items:center;flex:none}
 .bc-lines{flex:1}
 .sk{height:11px;border-radius:6px;background:#eceef7;margin-bottom:9px}
 .sk.w60{width:60%}.sk.w80{width:80%}
 .bc-price{display:flex;align-items:center;gap:10px;margin-top:12px}
-.bc-price .store-ic{width:34px;height:34px;border-radius:9px;background:#ff9900;display:grid;place-items:center;color:#fff;font-weight:800;font-family:"Sora",sans-serif;font-size:.95rem}
-.bc-price b{font-family:"Sora",sans-serif;font-size:1.45rem}
+.bc-price .store-ic{width:34px;height:34px;border-radius:9px;background:#ff9900;display:grid;place-items:center;color:#fff;font-weight:800;font-family:"Bricolage Grotesque",sans-serif;font-size:.95rem}
+.bc-price b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.45rem}
 .compare-card{position:absolute;right:0;top:118px;width:min(76%,330px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:18px;animation:floaty 7s .8s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 .compare-card .cc-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.compare-card .cc-head b{font-family:"Sora",sans-serif;font-size:.98rem}
-.mini-brand{display:flex;align-items:center;gap:5px;font-family:"Sora",sans-serif;font-weight:800;font-size:.8rem;color:var(--brand)}
+.compare-card .cc-head b{font-family:"Bricolage Grotesque",sans-serif;font-size:.98rem}
+.mini-brand{display:flex;align-items:center;gap:5px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:.8rem;color:var(--brand)}
 .mini-brand .mark{width:18px;height:18px}
 .store-row{display:flex;align-items:center;gap:11px;padding:10px;border-radius:12px;border:1.5px solid transparent}
 .store-row + .store-row{margin-top:4px}
-.store-row.best{border-color:var(--brand);background:#fbfaff;position:relative}
+.store-row.best{border-color:var(--brand);background:#f7fafc;position:relative}
 .best-tag{position:absolute;top:-9px;left:10px;background:var(--save);color:#fff;font-size:.6rem;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:6px}
-.store-ic{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;color:#fff;font-weight:800;font-family:"Sora",sans-serif;font-size:.9rem;flex:none}
+.store-ic{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;color:#fff;font-weight:800;font-family:"Bricolage Grotesque",sans-serif;font-size:.9rem;flex:none}
 .store-row .sp{flex:1;min-width:0}
-.store-row .sp b{font-family:"Sora",sans-serif;font-size:1.02rem;display:block;line-height:1.2}
+.store-row .sp b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.02rem;display:block;line-height:1.2}
 .store-row .sp small{color:var(--save);font-weight:700;font-size:.76rem}
 .store-row .sp small.higher{color:var(--red)}
-.save-pill{position:absolute;right:14px;bottom:-24px;background:var(--save);color:#fff;font-family:"Sora",sans-serif;font-weight:700;font-size:1rem;padding:13px 24px;border-radius:999px;box-shadow:0 14px 30px rgba(10,138,95,.4);animation:floaty 7s 1.6s ease-in-out infinite;white-space:nowrap}
+.save-pill{position:absolute;right:14px;bottom:-24px;background:var(--save);color:#fff;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1rem;padding:13px 24px;border-radius:999px;box-shadow:0 14px 30px rgba(10,138,95,.4);animation:floaty 7s 1.6s ease-in-out infinite;white-space:nowrap}
 .save-pill b{font-size:1.08rem}
 .stage-dots{display:flex;gap:7px;justify-content:center;margin-top:26px}
 .stage-dots i{width:8px;height:8px;border-radius:99px;background:var(--line2);transition:all .3s}
@@ -156,7 +163,7 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 
 <!-- Splash -->
 <div id="splash" aria-hidden="true">
-  <svg class="mark-lg" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#5146d8"/><path d="M18 14h20l12 12v20a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4Z" fill="#fff" opacity=".16"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#7ef0c1" stroke-width="4.5" stroke-linecap="round"/></svg>
+  <svg class="mark-lg" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0e2a47"/><path d="M18 14h20l12 12v20a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4Z" fill="#fff" opacity=".16"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#e3b341" stroke-width="4.5" stroke-linecap="round"/></svg>
   <div class="word" id="splashWord"></div>
   <p>Compare · Track · Save</p>
 </div>
@@ -165,8 +172,8 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 <nav>
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="WORTHIT home">
-      <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#5146d8"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#7ef0c1" stroke-width="4.5" stroke-linecap="round"/></svg>
-      <span><span class="wm">worth<i>it</i></span><small>Price Comparison</small></span>
+      <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0e2a47"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#e3b341" stroke-width="4.5" stroke-linecap="round"/></svg>
+      <span><span class="wm">WORTH<i>IT</i></span><small>Before You Buy</small></span>
     </a>
     <div class="nav-right">
       <div class="nav-links">
@@ -251,7 +258,7 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 #report{display:none;margin-top:26px}
 #report.show{display:block;animation:fadein .5s both}
 .rep-head{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
-.rep-thumb{width:58px;height:58px;border-radius:14px;background:linear-gradient(160deg,#eef2ff,#e2e6fb);display:grid;place-items:center;flex:none;color:var(--brand)}
+.rep-thumb{width:58px;height:58px;border-radius:14px;background:linear-gradient(160deg,#eaf0f7,#d7e0ee);display:grid;place-items:center;flex:none;color:var(--brand)}
 .rep-head h3{margin:0;font-size:1.3rem}
 .rep-head .sub{color:var(--muted);font-weight:600;font-size:.88rem}
 .verdict-banner{border-radius:14px;padding:14px 18px;font-weight:700;display:flex;gap:10px;align-items:center;margin:14px 0 20px;font-size:.98rem}
@@ -259,32 +266,32 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 .verdict-banner.wait{background:var(--amber-bg);color:var(--amber)}
 .rep-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:start}
 @media(max-width:880px){.rep-grid{grid-template-columns:1fr}}
-.rep-block h4{font-family:"Sora",sans-serif;margin:0 0 12px;font-size:1rem;display:flex;align-items:center;gap:8px}
+.rep-block h4{font-family:"Bricolage Grotesque",sans-serif;margin:0 0 12px;font-size:1rem;display:flex;align-items:center;gap:8px}
 .rep-block h4 svg{color:var(--brand)}
 .store-list{display:grid;gap:8px}
 .big-row{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:#fff}
-.big-row.best{border-color:var(--brand);background:#fbfaff;position:relative;margin-top:8px}
+.big-row.best{border-color:var(--brand);background:#f7fafc;position:relative;margin-top:8px}
 .big-row .sp{flex:1;min-width:0}
 .big-row .sp .nm{font-weight:800;font-size:.95rem}
 .big-row .sp small{display:block;color:var(--muted);font-weight:600;font-size:.78rem}
 .big-row .pr{text-align:right}
-.big-row .pr b{font-family:"Sora",sans-serif;font-size:1.12rem;display:block;line-height:1.15}
+.big-row .pr b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.12rem;display:block;line-height:1.15}
 .big-row .pr small{color:var(--save);font-weight:800;font-size:.76rem}
 .big-row .pr small.higher{color:var(--red)}
 .chart-box{border:1px solid var(--line);border-radius:14px;padding:16px;background:#fff}
 .chart-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
 .chart-stats .cs{background:var(--bg-soft);border-radius:12px;padding:10px 12px}
 .chart-stats .cs small{display:block;color:var(--muted);font-weight:700;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase}
-.chart-stats .cs b{font-family:"Sora",sans-serif;font-size:1rem}
+.chart-stats .cs b{font-family:"Bricolage Grotesque",sans-serif;font-size:1rem}
 .chart-line{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 1.4s .2s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 .coupon{border:1.5px dashed var(--save);background:var(--save-bg);border-radius:14px;padding:16px;margin-top:16px}
 .coupon .code{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px}
-.coupon .code b{font-family:"Sora",sans-serif;letter-spacing:.12em;background:#fff;border:1.5px dashed var(--line2);padding:9px 16px;border-radius:10px;font-size:1rem}
+.coupon .code b{font-family:"Bricolage Grotesque",sans-serif;letter-spacing:.12em;background:#fff;border:1.5px dashed var(--line2);padding:9px 16px;border-radius:10px;font-size:1rem}
 .copy-btn{background:var(--save);color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:800;font-family:inherit;cursor:pointer;min-height:2.75rem}
 .look{border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:16px;display:flex;gap:14px;align-items:center;background:#fff}
 .look .sp{flex:1}
-.look b{font-family:"Sora",sans-serif}
+.look b{font-family:"Bricolage Grotesque",sans-serif}
 .look small{display:block;color:var(--muted);font-weight:600}
 .look .save-tag{color:var(--save-dark);font-weight:800;white-space:nowrap}
 .alert-box{border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:16px;background:var(--bg-soft)}
@@ -317,13 +324,13 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 .cat-panel .cp-head h3{margin:0;font-size:1.2rem}
 .cat-panel .cp-head span{color:var(--muted);font-weight:700;font-size:.88rem}
 .cat-rows{display:grid;gap:8px}
-.cat-save{margin-top:16px;background:var(--save);color:#fff;border-radius:12px;padding:13px 18px;font-weight:800;font-family:"Sora",sans-serif;display:inline-block}
+.cat-save{margin-top:16px;background:var(--save);color:#fff;border-radius:12px;padding:13px 18px;font-weight:800;font-family:"Bricolage Grotesque",sans-serif;display:inline-block}
 
 /* ---------- Steps ---------- */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:820px){.steps{grid-template-columns:1fr}}
 .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.step .n{font-family:"Sora",sans-serif;font-weight:800;font-size:.85rem;color:var(--brand);background:var(--brand-soft);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;margin-bottom:13px}
+.step .n{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:.85rem;color:var(--brand);background:var(--brand-soft);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;margin-bottom:13px}
 .step h3{margin:0 0 6px;font-size:1.1rem}
 .step p{margin:0;color:var(--ink2);font-size:.93rem}
 
@@ -331,10 +338,10 @@ nav{position:sticky;top:0;z-index:60;background:var(--nav-bg);backdrop-filter:bl
 .disclosure{background:var(--ink);color:#c6cbdd;border-radius:24px;padding:28px}
 .disclosure h2{color:#fff;margin:0 0 12px;font-size:1.45rem}
 .disclosure ul{margin:0;padding-left:20px;display:grid;gap:8px;font-size:.95rem}
-.disclosure b{color:#7ef0c1}
+.disclosure b{color:#e3b341}
 footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);font-size:.88rem;font-weight:600}
 footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
-footer .fbrand{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:800;font-family:"Sora",sans-serif}
+footer .fbrand{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:800;font-family:"Bricolage Grotesque",sans-serif}
 footer .fbrand .mark{width:28px;height:28px}
 </style>
 
@@ -347,7 +354,7 @@ footer .fbrand .mark{width:28px;height:28px}
 .nav-dl{padding:11px 20px !important;min-height:3rem;font-size:.95rem}
 .menu-btn{background:#fff;border:1px solid var(--line);border-radius:12px;width:48px;height:48px;display:grid;place-items:center;cursor:pointer;color:var(--ink);flex:none}
 .menu-btn:hover{border-color:var(--brand);color:var(--brand)}
-.topsearch{background:linear-gradient(180deg,#eceaff,#f6f5ff);padding:14px 0 6px}
+.topsearch{background:linear-gradient(180deg,#e8edf4,#f2f5f9);padding:14px 0 6px}
 .searchbar{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--line2);border-radius:14px;padding:6px 10px;box-shadow:var(--shadow-sm)}
 .searchbar:focus-within{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
 .searchbar input{flex:1;border:0;background:transparent;font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink);padding:8px 4px;min-width:0}
@@ -377,7 +384,7 @@ footer .fbrand .mark{width:28px;height:28px}
 .deal-name{font-weight:700;font-size:.96rem;line-height:1.35;margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
 .deal-price{display:flex;align-items:center;gap:9px}
 .deal-price .store-ic{width:30px;height:30px;font-size:.8rem;border-radius:8px}
-.deal-price b{font-family:"Sora",sans-serif;font-size:1.3rem}
+.deal-price b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.3rem}
 .deal-price s{color:var(--muted);font-weight:700;font-size:.9rem}
 .deal-off{display:flex;align-items:center;gap:7px;margin-top:8px;color:var(--save-dark);font-weight:800;font-size:.94rem}
 .deal-off .off-ic{width:19px;height:19px;border-radius:50%;background:var(--save);color:#fff;display:grid;place-items:center;flex:none}
@@ -389,8 +396,8 @@ footer .fbrand .mark{width:28px;height:28px}
 
 /* ---------- Category banner ---------- */
 .cat-banner{background:linear-gradient(140deg,#e3e9ff 0%,#efeaff 55%,#e7f3ff 100%);border-radius:26px;padding:52px 26px 26px;position:relative;overflow:hidden}
-.cat-banner::after{content:"W";position:absolute;right:-10px;top:6px;font-family:"Sora",sans-serif;font-weight:800;font-size:11rem;color:rgba(81,70,216,.08);line-height:1;pointer-events:none}
-.cb-badge{position:absolute;top:0;left:0;background:#2456e6;color:#fff;font-family:"Sora",sans-serif;font-weight:700;font-size:1.05rem;padding:11px 22px;border-radius:0 0 16px 0}
+.cat-banner::after{content:"W";position:absolute;right:-10px;top:6px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:11rem;color:rgba(14,42,71,.08);line-height:1;pointer-events:none}
+.cb-badge{position:absolute;top:0;left:0;background:#2456e6;color:#fff;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.05rem;padding:11px 22px;border-radius:0 0 16px 0}
 .cat-banner h2{text-align:center;font-size:clamp(1.7rem,5vw,2.4rem);margin:0 0 12px}
 .cb-line{display:flex;gap:10px 26px;justify-content:center;flex-wrap:wrap;color:var(--save-dark);font-weight:800;font-size:.94rem;margin-bottom:24px}
 .cb-line span{display:inline-flex;gap:7px;align-items:center}
@@ -404,10 +411,10 @@ footer .fbrand .mark{width:28px;height:28px}
 .drawer.open{transform:none}
 .drawer-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
 .drawer-top .brand .mark{width:42px;height:42px}
-.drawer-x{background:#f1f2f9;border:0;width:44px;height:44px;border-radius:12px;font-size:1.3rem;cursor:pointer;color:var(--ink);display:grid;place-items:center}
-.welcome{display:flex;align-items:center;gap:13px;background:#f7f7fc;border-radius:16px;padding:14px 16px;margin-bottom:16px}
+.drawer-x{background:#edf1f6;border:0;width:44px;height:44px;border-radius:12px;font-size:1.3rem;cursor:pointer;color:var(--ink);display:grid;place-items:center}
+.welcome{display:flex;align-items:center;gap:13px;background:#f2f5f9;border-radius:16px;padding:14px 16px;margin-bottom:16px}
 .welcome .avatar{width:52px;height:52px;border-radius:50%;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand);flex:none}
-.welcome b{font-family:"Sora",sans-serif;font-size:1.1rem;flex:1}
+.welcome b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.1rem;flex:1}
 .welcome .btn{min-height:2.9rem;padding:10px 24px}
 .login-note{color:var(--ink2);font-weight:600;font-size:.9rem;background:var(--save-bg);border-radius:10px;padding:10px 14px;margin:0 0 14px}
 .drawer-search{margin-bottom:8px;box-shadow:none}
@@ -429,14 +436,14 @@ footer .fbrand .mark{width:28px;height:28px}
 /* ---------- Install modal ---------- */
 .modal-overlay{position:fixed;inset:0;background:rgba(9,10,30,.5);z-index:120;display:grid;place-items:center;padding:18px}
 .modal{background:#fff;border-radius:22px;max-width:480px;width:100%;padding:28px;position:relative;box-shadow:var(--shadow);max-height:88vh;overflow-y:auto;animation:markpop .35s cubic-bezier(.2,.9,.3,1.15) both}
-.modal-x{position:absolute;top:14px;right:14px;background:#f1f2f9;border:0;width:42px;height:42px;border-radius:11px;font-size:1.2rem;cursor:pointer}
+.modal-x{position:absolute;top:14px;right:14px;background:#edf1f6;border:0;width:42px;height:42px;border-radius:11px;font-size:1.2rem;cursor:pointer}
 .modal .m-logo{display:flex;align-items:center;gap:11px;margin-bottom:12px}
 .modal .m-logo .mark{width:46px;height:46px}
 .modal h3{margin:0;font-size:1.35rem}
 .modal p{color:var(--ink2);margin:0 0 16px;font-size:.96rem}
 .install-steps{display:grid;gap:12px;margin-top:16px}
 .install-steps .istep{background:var(--bg-soft);border-radius:14px;padding:14px 16px}
-.install-steps b{font-family:"Sora",sans-serif;font-size:.95rem}
+.install-steps b{font-family:"Bricolage Grotesque",sans-serif;font-size:.95rem}
 .install-steps ol{margin:8px 0 0;padding-left:20px;color:var(--ink2);font-size:.92rem;display:grid;gap:3px}
 </style>
 
@@ -563,7 +570,7 @@ footer .fbrand .mark{width:28px;height:28px}
 
 <footer>
   <div class="wrap">
-    <span class="fbrand"><svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#5146d8"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#7ef0c1" stroke-width="4.5" stroke-linecap="round"/></svg>worthit</span>
+    <span class="fbrand"><svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0e2a47"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#e3b341" stroke-width="4.5" stroke-linecap="round"/></svg><span class="fbrand-lock"><span class="fbrand-name">WORTH<em>IT</em></span><small>Before You Buy</small></span></span>
     <span>WORTHIT by Sahil Khan · Compare prices across 100+ stores, worldwide.</span>
     <span>Demo version · Confirm final prices at the store</span>
   </div>
@@ -573,7 +580,7 @@ footer .fbrand .mark{width:28px;height:28px}
 <div class="drawer-overlay" id="drawerOverlay" hidden></div>
 <aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
   <div class="drawer-top">
-    <span class="brand"><svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#5146d8"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#7ef0c1" stroke-width="4.5" stroke-linecap="round"/></svg><span><span class="wm">worth<i>it</i></span><small>Price Comparison</small></span></span>
+    <span class="brand"><svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0e2a47"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#e3b341" stroke-width="4.5" stroke-linecap="round"/></svg><span><span class="wm">WORTH<i>IT</i></span><small>Before You Buy</small></span></span>
     <button type="button" class="drawer-x" id="drawerClose" aria-label="Close menu">&#10005;</button>
   </div>
   <div class="welcome">
@@ -609,7 +616,7 @@ footer .fbrand .mark{width:28px;height:28px}
       <button type="button" data-goto="compare">Set a Price Drop Alert</button>
     </div>
     <a href="#deals" class="drawer-link">Refer &amp; Win</a>
-    <a href="#deals" class="drawer-link"><span class="lft"><svg width="20" height="20" viewBox="0 0 24 24" fill="#5146d8" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.4 5c3.4 0 5.3 3.6 3.6 6.7C19.5 16.1 12 21 12 21z" transform="scale(.92) translate(1,1)"/></svg>Wishlist</span></a>
+    <a href="#deals" class="drawer-link"><span class="lft"><svg width="20" height="20" viewBox="0 0 24 24" fill="#0e2a47" aria-hidden="true"><path d="M12 21s-7.5-4.9-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.4 5c3.4 0 5.3 3.6 3.6 6.7C19.5 16.1 12 21 12 21z" transform="scale(.92) translate(1,1)"/></svg>Wishlist</span></a>
   </nav>
   <div class="drawer-meta">
     <button type="button" class="meta-row" id="regionRow"><span>Country / region</span><b><span id="regionLabel">Worldwide (USD $)</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg></b></button>
@@ -630,11 +637,12 @@ footer .fbrand .mark{width:28px;height:28px}
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="appModalTitle">
     <button type="button" class="modal-x" id="modalClose" aria-label="Close">&#10005;</button>
     <div class="m-logo">
-      <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#5146d8"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#7ef0c1" stroke-width="4.5" stroke-linecap="round"/></svg>
-      <h3 id="appModalTitle">Get the WORTHIT App</h3>
+      <svg class="mark" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0e2a47"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 44h16" stroke="#e3b341" stroke-width="4.5" stroke-linecap="round"/></svg>
+      <span class="m-lock"><h3 id="appModalTitle">WORTHIT</h3><small>Before You Buy</small></span>
     </div>
     <p>WORTHIT is a free web app — there is no APK file and no app-store download. Add it to your home screen once, and it opens full-screen like a native app, from anywhere in the world.</p>
-    <button type="button" class="btn btn-main" id="installBtn" hidden style="width:100%">Install WORTHIT</button>
+    <button type="button" class="btn btn-main" id="installBtn" style="width:100%">Install WORTHIT</button>
+    <p class="install-status" id="installStatus" hidden></p>
     <div class="install-steps">
       <div class="istep"><b>Android &middot; Chrome</b><ol><li>Tap the browser menu (three dots, top right)</li><li>Tap &ldquo;Add to Home screen&rdquo;</li><li>Tap &ldquo;Add&rdquo; — the WORTHIT icon appears on your home screen</li></ol></div>
       <div class="istep"><b>iPhone &middot; Safari</b><ol><li>Tap the Share button</li><li>Tap &ldquo;Add to Home Screen&rdquo;</li><li>Tap &ldquo;Add&rdquo; — done</li></ol></div>
@@ -643,6 +651,79 @@ footer .fbrand .mark{width:28px;height:28px}
   </div>
 </div>
 
+
+<style>
+/* ================= PREMIUM IDENTITY — WORTHIT · Before You Buy ================= */
+.modal-overlay[hidden]{display:none !important}
+.strip{background:linear-gradient(90deg,#c9992e,#e3b341 45%,#c9992e);color:#0a1931;font-weight:700;letter-spacing:.01em}
+.strip b{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+/* Logo lockup — identical in header, drawer, popup and footer */
+.brand{gap:12px}
+.brand .mark{width:46px;height:46px;filter:drop-shadow(0 6px 14px rgba(10,25,49,.28))}
+.brand .wm{font-size:1.62rem;letter-spacing:.045em;line-height:1;color:var(--navy)}
+.brand .wm i{font-style:normal;color:var(--gold-dark)}
+.brand small{font-size:.6rem;letter-spacing:.34em;color:var(--gold-dark);margin-top:4px}
+.drawer-top .brand .mark{width:46px;height:46px}
+.modal .m-logo{gap:13px}
+.modal .m-logo .mark{width:50px;height:50px}
+.modal .m-logo h3{font-size:1.45rem;letter-spacing:.045em;margin:0;color:var(--navy)}
+.m-lock{display:flex;flex-direction:column;line-height:1.05}
+.m-lock small{font-size:.58rem;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-dark);margin-top:3px}
+.fbrand{align-items:center}
+.fbrand .mark{width:34px;height:34px}
+.fbrand-lock{display:flex;flex-direction:column;line-height:1.05}
+.fbrand-name{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:1.15rem;letter-spacing:.045em;color:var(--navy)}
+.fbrand-name em{font-style:normal;color:var(--gold-dark)}
+.fbrand-lock small{font-family:"Manrope",sans-serif;font-size:.56rem;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-dark);margin-top:3px}
+
+/* Download buttons — solid gold, unmistakably premium */
+.download-btn{background:linear-gradient(180deg,#eec25e,#dfae37) !important;color:#0a1931 !important;box-shadow:0 12px 26px rgba(201,153,46,.4) !important;border:0}
+.download-btn:hover{background:linear-gradient(180deg,#f2cd72,#e3b341) !important}
+
+/* Splash — deep navy stage */
+#splash{background:radial-gradient(120% 120% at 50% 20%,#16305a 0%,#0a1931 62%)}
+#splash .word{color:#fff}
+#splash .word span.brand{color:var(--gold)}
+#splash p{color:#e3b341}
+
+/* Hero — dark navy cinematic stage, white cards float on top */
+.topsearch{background:linear-gradient(180deg,#0a1931,#0d2142);padding-top:16px}
+.hero{background:linear-gradient(180deg,#0d2142 0%,#0a1931 55%,#0a1931 100%);color:#fff;padding-top:34px}
+.hero .eyebrow{color:var(--gold)}
+.hero-center h1{color:#fff;font-size:clamp(2.5rem,6.6vw,4.1rem);letter-spacing:-.01em}
+.hero h1 .typed{color:var(--gold)}
+.hero .lead{color:#c6d2e4}
+.hero-points .hp b{color:#fff}
+.hero-points .hp small{color:#9fb0c8}
+.hero-points .laurel{color:var(--gold)}
+.hero .btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.trust{border-top-color:rgba(255,255,255,.22)}
+.trust .t{color:#dbe4f2}
+.trust .t svg{color:var(--gold)}
+.store-strip span{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.2);color:#e8eef7}
+.stage-dots i{background:rgba(255,255,255,.3)}
+.stage-dots i.on{background:var(--gold)}
+.demo-badge{background:var(--gold);color:#0a1931}
+
+/* Type + spacing polish across the page */
+h1,h2,h3,.disp{letter-spacing:-.01em}
+.sec-head h2{font-size:clamp(1.9rem,4.6vw,2.7rem)}
+.deal-card,.feat,.step{border-color:#dde4ee}
+.deal-card:hover,.feat:hover{box-shadow:0 22px 44px rgba(10,25,49,.14)}
+.cat-banner{background:linear-gradient(140deg,#dbe5f5 0%,#eef1f8 55%,#fdf3d7 100%)}
+.cat-banner::after{color:rgba(14,42,71,.07)}
+.cb-badge{background:var(--navy)}
+.chip.on,.cat-tab.on{background:var(--navy);border-color:var(--navy)}
+.btn-main{background:var(--navy)}
+.btn-main:hover{background:var(--navy2)}
+
+/* Install modal — steps light up when the button is tapped */
+.install-status{background:var(--save-bg);color:var(--save-dark);border-radius:10px;padding:11px 14px;font-weight:700;font-size:.9rem;margin:14px 0 0}
+.install-steps.highlight .istep{border:1.5px solid var(--gold);background:#fdf6e0}
+.install-steps .istep{border:1.5px solid transparent;transition:border-color .3s,background .3s}
+</style>
 <script>
 (function(){
 "use strict";
@@ -675,7 +756,7 @@ var STORES={
  "Meesho":{c:"#f43397",i:"M",url:function(q){return "https://www.meesho.com/search?q="+q;}}
 };
 function storeIc(name,size){
-  var s=STORES[name]||{c:"#5146d8",i:name.charAt(0)};
+  var s=STORES[name]||{c:"#0e2a47",i:name.charAt(0)};
   var sz=size||36;
   return '<span class="store-ic" style="background:'+s.c+';width:'+sz+'px;height:'+sz+'px">'+esc(s.i)+'</span>';
 }
@@ -787,19 +868,19 @@ var SCENES=[
 ];
 var SITE_META={"Expedia":{c:"#1a56db",i:"E"},"Kayak":{c:"#ff690f",i:"K"},"Booking.com":{c:"#003580",i:"B"},"Hotels.com":{c:"#d32f2f",i:"H"}};
 function siteIc(name){
-  var s=SITE_META[name]||STORES[name]||{c:"#5146d8",i:name.charAt(0)};
+  var s=SITE_META[name]||STORES[name]||{c:"#0e2a47",i:name.charAt(0)};
   return '<span class="store-ic" style="background:'+s.c+'">'+esc(s.i)+'</span>';
 }
 var THUMBS={
- phone:'<svg width="46" height="70" viewBox="0 0 46 70" fill="none"><rect x="3" y="3" width="40" height="64" rx="9" fill="#5146d8"/><rect x="8" y="10" width="30" height="46" rx="4" fill="#a5b4fc"/><circle cx="16" cy="17" r="3.4" fill="#0b1220"/><circle cx="16" cy="26" r="3.4" fill="#0b1220"/><rect x="18" y="60" width="10" height="3" rx="1.5" fill="#fff"/></svg>',
- flight:'<svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#5146d8" stroke-width="1.8"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>',
- hotel:'<svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#5146d8" stroke-width="1.8"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>'
+ phone:'<svg width="46" height="70" viewBox="0 0 46 70" fill="none"><rect x="3" y="3" width="40" height="64" rx="9" fill="#0e2a47"/><rect x="8" y="10" width="30" height="46" rx="4" fill="#9db4d4"/><circle cx="16" cy="17" r="3.4" fill="#0b1220"/><circle cx="16" cy="26" r="3.4" fill="#0b1220"/><rect x="18" y="60" width="10" height="3" rx="1.5" fill="#fff"/></svg>',
+ flight:'<svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#0e2a47" stroke-width="1.8"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>',
+ hotel:'<svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#0e2a47" stroke-width="1.8"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>'
 };
 var si=0, dotsBox=$("stageDots");
 SCENES.forEach(function(_,i){ var d=document.createElement("i"); if(i===0)d.className="on"; dotsBox.appendChild(d); });
 function renderScene(idx){
   var sc=SCENES[idx];
-  var base='<div class="bc-top"><svg width="18" height="18" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="14" fill="#5146d8"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>'+sc.top+'</span><span class="pill">View options</span></div>';
+  var base='<div class="bc-top"><svg width="18" height="18" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="14" fill="#0e2a47"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>'+sc.top+'</span><span class="pill">View options</span></div>';
   base+='<div class="bc-prod"><div class="bc-thumb">'+THUMBS[sc.thumb]+'</div><div class="bc-lines"><div class="sk w80"></div><div class="sk w60"></div><div class="sk"></div></div></div>';
   if(sc.baseStore){
     base+='<div class="bc-price">'+storeIc(sc.baseStore,34)+'<b>'+money(sc.basePrice)+'</b></div>';
@@ -811,7 +892,7 @@ function renderScene(idx){
     var pctCls=r[2].indexOf("higher")>-1?"higher":"";
     return '<div class="store-row'+(r[3]?' best':'')+'">'+(r[3]?'<span class="best-tag">BEST DEAL</span>':'')+siteIc(r[0])+'<span class="sp"><b>'+money(r[1])+'</b><small class="'+pctCls+'">'+esc(r[2])+'</small></span>'+(r[3]?'<span class="btn btn-buy" style="pointer-events:none">Buy Now</span>':'')+'</div>';
   }).join("");
-  $("compareCard").innerHTML='<div class="cc-head"><b>Compare prices</b><span class="mini-brand"><svg class="mark" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="14" fill="#5146d8"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>worthit</span></div>'+rows;
+  $("compareCard").innerHTML='<div class="cc-head"><b>Compare prices</b><span class="mini-brand"><svg class="mark" viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="14" fill="#0e2a47"/><path d="M21 24l5.5 14L32 27l5.5 11L43 24" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>WORTHIT</span></div>'+rows;
   $("savePill").innerHTML=sc.save;
   Array.prototype.forEach.call(dotsBox.children,function(d,i){ d.className=i===idx?"on":""; });
 }
@@ -890,12 +971,12 @@ function chartSVG(hist,low){
   var area="M"+pts[0][0].toFixed(1)+","+(H-pb)+" L"+pts.map(function(p){return p[0].toFixed(1)+","+p[1].toFixed(1);}).join(" L")+" L"+pts[pts.length-1][0].toFixed(1)+","+(H-pb)+" Z";
   var li=hist.indexOf(low), lp=pts[li], cp=pts[pts.length-1];
   return '<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="90-day price history graph">'
-    +'<path d="'+area+'" fill="rgba(81,70,216,.10)"/>'
-    +'<polyline class="chart-line" points="'+line+'" fill="none" stroke="#5146d8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+    +'<path d="'+area+'" fill="rgba(14,42,71,.10)"/>'
+    +'<polyline class="chart-line" points="'+line+'" fill="none" stroke="#0e2a47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
     +'<circle cx="'+lp[0]+'" cy="'+lp[1]+'" r="6" fill="#0a8a5f" stroke="#fff" stroke-width="2.5"/>'
-    +'<text x="'+Math.min(lp[0]+10,W-120)+'" y="'+(lp[1]-12)+'" font-size="13" font-weight="800" fill="#067350" font-family="Sora,sans-serif">Lowest '+money(low)+'</text>'
-    +'<circle cx="'+cp[0]+'" cy="'+cp[1]+'" r="6" fill="#5146d8" stroke="#fff" stroke-width="2.5"/>'
-    +'<text x="'+(cp[0]-118)+'" y="'+(cp[1]-12)+'" font-size="13" font-weight="800" fill="#5146d8" font-family="Sora,sans-serif">Now '+money(hist[hist.length-1])+'</text>'
+    +'<text x="'+Math.min(lp[0]+10,W-120)+'" y="'+(lp[1]-12)+'" font-size="13" font-weight="800" fill="#067350" font-family="Bricolage Grotesque,sans-serif">Lowest '+money(low)+'</text>'
+    +'<circle cx="'+cp[0]+'" cy="'+cp[1]+'" r="6" fill="#0e2a47" stroke="#fff" stroke-width="2.5"/>'
+    +'<text x="'+(cp[0]-118)+'" y="'+(cp[1]-12)+'" font-size="13" font-weight="800" fill="#0e2a47" font-family="Bricolage Grotesque,sans-serif">Now '+money(hist[hist.length-1])+'</text>'
     +'<text x="'+pl+'" y="'+(H-6)+'" font-size="11.5" fill="#6d7690" font-weight="700">90 days ago</text>'
     +'<text x="'+(W-52)+'" y="'+(H-6)+'" font-size="11.5" fill="#6d7690" font-weight="700">Today</text>'
     +'</svg>';
@@ -1013,7 +1094,7 @@ var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 function esc(t){return String(t).replace(/[&<>"]/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m];});}
 function money(n){return "$"+Math.round(n).toLocaleString("en-US");}
 var STOREC={"Amazon":"#ff9900","Flipkart":"#2874f0","Walmart":"#0071ce","Target":"#cc0000","eBay":"#e53238","Myntra":"#ff3f6c","Ajio":"#2c4152","Nykaa":"#fc2779","Meesho":"#f43397"};
-function storeIc(name){var c=STOREC[name]||"#5146d8";return '<span class="store-ic" style="background:'+c+'">'+esc(name.charAt(0))+'</span>';}
+function storeIc(name){var c=STOREC[name]||"#0e2a47";return '<span class="store-ic" style="background:'+c+'">'+esc(name.charAt(0))+'</span>';}
 
 function goCompare(name){
   var inp=$("demoInput"); if(inp) inp.value=name;
@@ -1118,31 +1199,52 @@ drawer.querySelectorAll("[data-region]").forEach(function(b){
   });
 });
 
-/* Install / Download App */
+/* Install / Download App — modal opens ONLY from a Download App tap, never on page load */
 var deferredPrompt=null;
-function showInstallPrompt(ev){ var fn=ev["prompt"]; if(typeof fn==="function"){ fn.call(ev); } }
 window.addEventListener("beforeinstallprompt",function(e){
   e.preventDefault(); deferredPrompt=e;
-  var ib=$("installBtn"); if(ib) ib.hidden=false;
 });
+window.addEventListener("appinstalled",function(){ deferredPrompt=null; closeModal(); });
 function openModal(){ $("appModal").hidden=false; document.body.style.overflow="hidden"; }
 function closeModal(){ var m=$("appModal"); if(m) m.hidden=true; if(!drawer.classList.contains("open")) document.body.style.overflow=""; }
+function showInstallSteps(){
+  var st=$("installStatus");
+  if(st){
+    st.hidden=false;
+    st.textContent="One-tap install is not offered by this browser — no problem. Follow the steps for your device below; it takes about 10 seconds and the WORTHIT icon lands on your home screen.";
+  }
+  var steps=document.querySelector(".install-steps");
+  if(steps){
+    steps.classList.add("highlight");
+    steps.scrollIntoView({behavior:reduced?"auto":"smooth",block:"nearest"});
+  }
+}
+function tryInstall(){
+  if(deferredPrompt){
+    var dp=deferredPrompt; deferredPrompt=null;
+    var showPrompt=dp["prompt"]; showPrompt.call(dp);
+    dp.userChoice.then(function(){ closeModal(); },function(){ showInstallSteps(); });
+  }else{
+    showInstallSteps();
+  }
+}
 document.querySelectorAll(".download-btn").forEach(function(b){
   b.addEventListener("click",function(){
     closeDrawer();
-    if(deferredPrompt){
-      showInstallPrompt(deferredPrompt);
-      deferredPrompt.userChoice.then(function(){ deferredPrompt=null; });
-    }else{
-      setTimeout(openModal,60);
-    }
+    if(deferredPrompt){ tryInstall(); }
+    else{ setTimeout(openModal,60); }
   });
 });
-$("installBtn").addEventListener("click",function(){
-  if(deferredPrompt){ showInstallPrompt(deferredPrompt); deferredPrompt.userChoice.then(function(){ deferredPrompt=null; closeModal(); }); }
-});
+$("installBtn").addEventListener("click",tryInstall);
 $("modalClose").addEventListener("click",closeModal);
 $("appModal").addEventListener("click",function(e){ if(e.target===this) closeModal(); });
+
+/* Service worker — enables real home-screen install where the browser supports it */
+if("serviceWorker" in navigator){
+  var registerSW=function(){ navigator.serviceWorker.register("sw.js").catch(function(){}); };
+  if(document.readyState==="complete"){ registerSW(); }
+  else{ window.addEventListener("load",registerSW); }
+}
 
 /* Watch Demo */
 document.querySelectorAll(".watch-demo-btn").forEach(function(b){
