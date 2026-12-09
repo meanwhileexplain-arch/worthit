@@ -33,7 +33,7 @@
   --nav-bg:rgba(255,255,255,.9);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:hidden;overflow-x:clip}
 body{margin:0;font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
 h1,h2,h3,.disp{font-family:"Bricolage Grotesque","Manrope",sans-serif;letter-spacing:-.015em}
 a{color:var(--brand)}
@@ -53,7 +53,7 @@ section{padding:64px 0}
 }
 
 /* ---------- Splash ---------- */
-#splash{position:fixed;inset:0;overflow:hidden;z-index:200;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .55s ease,visibility .55s}
+#splash{position:fixed;inset:0;max-width:100vw;overflow:hidden;overflow-x:clip;z-index:200;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:opacity .55s ease,visibility .55s}
 #splash.gone{opacity:0;visibility:hidden}
 #splash .mark-lg{width:84px;height:84px;animation:markpop .8s cubic-bezier(.2,.9,.3,1.25) both}
 @keyframes markpop{0%{transform:scale(.4) rotate(-14deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
@@ -374,8 +374,8 @@ footer .fbrand .mark{width:28px;height:28px}
 
 /* ---------- Deals ---------- */
 .deal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-@media(max-width:920px){.deal-grid{grid-template-columns:repeat(2,1fr)}}
-.deal-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;cursor:pointer;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+@media(max-width:920px){.deal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.deal-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;cursor:pointer;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;min-width:0}
 .deal-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
 .deal-card.extra{display:none}
 .deal-grid.show-all .deal-card.extra{display:flex}
@@ -401,8 +401,8 @@ footer .fbrand .mark{width:28px;height:28px}
 .cat-banner h2{text-align:center;font-size:clamp(1.7rem,5vw,2.4rem);margin:0 0 12px}
 .cb-line{display:flex;gap:10px 26px;justify-content:center;flex-wrap:wrap;color:var(--save-dark);font-weight:800;font-size:.94rem;margin-bottom:24px}
 .cb-line span{display:inline-flex;gap:7px;align-items:center}
-.cb-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:640px;margin:0 auto;position:relative;z-index:1}
-@media(max-width:560px){.cb-grid{grid-template-columns:1fr 1fr;gap:10px}.cat-banner{padding:48px 14px 16px}}
+.cb-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;max-width:640px;margin:0 auto;position:relative;z-index:1}
+@media(max-width:560px){.cb-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.cat-banner{padding:48px 14px 16px}}
 
 /* ---------- Drawer ---------- */
 .drawer-overlay{position:fixed;inset:0;background:rgba(9,10,30,.45);z-index:90;opacity:0;transition:opacity .3s}
@@ -861,7 +861,7 @@ h1,h2,h3,.disp,.brand .wm,.deal-price b,.store-row .sp b,.big-row .pr b,.chart-s
 var $=function(id){return document.getElementById(id);};
 /* ===== AFFILIATE CONFIG ===== Add your IDs here when your affiliate accounts are approved.
    Leave empty and every button still goes straight to the real store, just without commission tracking. */
-window.AFFILIATE={amazonTag:"",cuelinksPubId:""};
+window.AFFILIATE={amazonTag:"worthitindia231-21",cuelinksPubId:""};
 var AFFILIATE=window.AFFILIATE;
 var money=function(n){return "₹"+Math.round(n).toLocaleString("en-IN");};
 var money2=function(n){return "₹"+n.toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});};
@@ -1228,10 +1228,12 @@ CATS.forEach(function(c,i){
 function renderCat(c){
   var rows=c.rows.map(function(r,i){
     var price=c.dec?money2(r[1]):money(r[1]);
+    var href=r[3];
+    if(/amazon\./i.test(href)&&window.AFFILIATE&&window.AFFILIATE.amazonTag){href+=(href.indexOf("?")>-1?"&tag=":"?tag=")+encodeURIComponent(window.AFFILIATE.amazonTag);}
     return '<div class="big-row'+(i===0?' best':'')+'">'+(i===0?'<span class="best-tag">BEST DEAL</span>':'')+siteIc(r[0])
       +'<span class="sp"><span class="nm">'+esc(r[0])+'</span><small>'+esc(r[2])+'</small></span>'
       +'<span class="pr"><b>'+price+'</b></span>'
-      +'<a class="btn btn-buy" href="'+r[3]+'" target="_blank" rel="nofollow sponsored noopener">Book</a></div>';
+      +'<a class="btn btn-buy" href="'+href+'" target="_blank" rel="nofollow sponsored noopener">Book</a></div>';
   }).join("");
   panel.innerHTML='<div class="cp-head"><h3>'+esc(c.title)+'</h3><span>'+esc(c.sub)+'</span></div><div class="cat-rows">'+rows+'</div><span class="cat-save">'+esc(c.save)+'</span>';
   panel.style.animation="none"; void panel.offsetWidth; panel.style.animation="";
@@ -1496,7 +1498,9 @@ var GC=[
 var grid=document.getElementById("gcGrid");
 if(grid){
   grid.innerHTML=GC.map(function(b,i){
-    return '<a class="gc-card'+(i>=8?' extra':'')+'" data-cat="'+b.cat+'" href="'+b.url+'" target="_blank" rel="nofollow sponsored noopener"><div class="gc-tile" style="background:'+b.c+'">'+b.n.charAt(0)+'</div><div class="gc-off">'+b.off+'</div><div class="gc-name">'+b.n+'</div></a>';
+    var u=b.url;
+    if(/amazon\./i.test(u)&&window.AFFILIATE&&window.AFFILIATE.amazonTag){u+=(u.indexOf("?")>-1?"&tag=":"?tag=")+encodeURIComponent(window.AFFILIATE.amazonTag);}
+    return '<a class="gc-card'+(i>=8?' extra':'')+'" data-cat="'+b.cat+'" href="'+u+'" target="_blank" rel="nofollow sponsored noopener"><div class="gc-tile" style="background:'+b.c+'">'+b.n.charAt(0)+'</div><div class="gc-off">'+b.off+'</div><div class="gc-name">'+b.n+'</div></a>';
   }).join("");
   var chips=document.getElementById("gcChips");
   chips.addEventListener("click",function(e){
